@@ -1,0 +1,1867 @@
+{
+  "flights": [
+    {
+      "skyId": "MNL",
+      "entityId": "1001",
+      "presentation": {
+        "title": "manila",
+        "suggestionTitle": "Manila (Any)",
+        "subtitle": "Philippines"
+      },
+      "navigation": {
+        "entityId": "1001",
+        "entityType": "CITY",
+        "localizedName": "manila",
+        "relevantFlightParams": {
+          "skyId": "MNL",
+          "entityId": "1001",
+          "flightPlaceType": "CITY",
+          "localizedName": "manila"
+        },
+        "relevantHotelParams": {
+          "entityId": "1001",
+          "entityType": "CITY",
+          "localizedName": "manila"
+        }
+      },
+      "lat": 14.5995,
+      "lng": 120.9842,
+      "price": 14422,
+      "availableDate": {
+        "departure": "2025-08-06T00:00:00",
+        "arrival": "2025-08-06T15:00:00",
+        "duration": "15 hours"
+      },
+      "hotels": [
+        {
+          "name": "Manila Hotel 1",
+          "rating": 4.4,
+          "price": 4786,
+          "perNight": true
+        },
+        {
+          "name": "Manila Hotel 2",
+          "rating": 4.8,
+          "price": 5108,
+          "perNight": true
+        },
+        {
+          "name": "Manila Hotel 3",
+          "rating": 4.4,
+          "price": 3991,
+          "perNight": true
+        },
+        {
+          "name": "Manila Hotel 4",
+          "rating": 4.1,
+          "price": 4327,
+          "perNight": true
+        },
+        {
+          "name": "Manila Hotel 5",
+          "rating": 3.9,
+          "price": 3137,
+          "perNight": true
+        }
+      ],
+      "airplane": {
+        "model": "Embraer E190",
+        "company": "Embraer"
+      }
+    },
+    {
+      "skyId": "TYO",
+      "entityId": "1002",
+      "presentation": {
+        "title": "tokyo",
+        "suggestionTitle": "Tokyo (Any)",
+        "subtitle": "Japan"
+      },
+      "navigation": {
+        "entityId": "1002",
+        "entityType": "CITY",
+        "localizedName": "tokyo",
+        "relevantFlightParams": {
+          "skyId": "TYO",
+          "entityId": "1002",
+          "flightPlaceType": "CITY",
+          "localizedName": "tokyo"
+        },
+        "relevantHotelParams": {
+          "entityId": "1002",
+          "entityType": "CITY",
+          "localizedName": "tokyo"
+        }
+      },
+      "lat": 35.6895,
+      "lng": 139.6917,
+      "price": 6286,
+      "availableDate": {
+        "departure": "2025-08-07T00:00:00",
+        "arrival": "2025-08-07T07:00:00",
+        "duration": "7 hours"
+      },
+      "hotels": [
+        {
+          "name": "Tokyo Hotel 1",
+          "rating": 3.9,
+          "price": 2719,
+          "perNight": true
+        },
+        {
+          "name": "Tokyo Hotel 2",
+          "rating": 4.8,
+          "price": 4146,
+          "perNight": true
+        },
+        {
+          "name": "Tokyo Hotel 3",
+          "rating": 3.6,
+          "price": 2852,
+          "perNight": true
+        },
+        {
+          "name": "Tokyo Hotel 4",
+          "rating": 4.9,
+          "price": 2035,
+          "perNight": true
+        },
+        {
+          "name": "Tokyo Hotel 5",
+          "rating": 4.8,
+          "price": 2882,
+          "perNight": true
+        }
+      ],
+      "airplane": {
+        "model": "Bombardier CRJ900",
+        "company": "Bombardier"
+      }
+    },
+    {
+      "skyId": "JFK",
+      "entityId": "1003",
+      "presentation": {
+        "title": "newyork",
+        "suggestionTitle": "New york (Any)",
+        "subtitle": "USA"
+      },
+      "navigation": {
+        "entityId": "1003",
+        "entityType": "CITY",
+        "localizedName": "new york",
+        "relevantFlightParams": {
+          "skyId": "JFK",
+          "entityId": "1003",
+          "flightPlaceType": "CITY",
+          "localizedName": "new york"
+        },
+        "relevantHotelParams": {
+          "entityId": "1003",
+          "entityType": "CITY",
+          "localizedName": "new york"
+        }
+      },
+      "lat": 40.7128,
+      "lng": -74.006,
+      "price": 10512,
+      "availableDate": {
+        "departure": "2025-08-08T00:00:00",
+        "arrival": "2025-08-09T01:00:00",
+        "duration": "25 hours"
+      },
+      "hotels": [
+        {
+          "name": "Newyork Hotel 1",
+          "rating": 3.8,
+          "price": 4880,
+          "perNight": true
+        },
+        {
+          "name": "Newyork Hotel 2",
+          "rating": 4.7,
+          "price": 2524,
+          "perNight": true
+        },
+        {
+          "name": "Newyork Hotel 3",
+          "rating": 4.1,
+          "price": 3743,
+          "perNight": true
+        },
+        {
+          "name": "Newyork Hotel 4",
+          "rating": 4.0,
+          "price": 4649,
+          "perNight": true
+        },
+        {
+          "name": "Newyork Hotel 5",
+          "rating": 4.6,
+          "price": 4091,
+          "perNight": true
+        }
+      ],
+      "airplane": {
+        "model": "Boeing 787",
+        "company": "Boeing"
+      }
+    },
+    {
+      "skyId": "LHR",
+      "entityId": "1004",
+      "presentation": {
+        "title": "london",
+        "suggestionTitle": "London (Any)",
+        "subtitle": "UK"
+      },
+      "navigation": {
+        "entityId": "1004",
+        "entityType": "CITY",
+        "localizedName": "london",
+        "relevantFlightParams": {
+          "skyId": "LHR",
+          "entityId": "1004",
+          "flightPlaceType": "CITY",
+          "localizedName": "london"
+        },
+        "relevantHotelParams": {
+          "entityId": "1004",
+          "entityType": "CITY",
+          "localizedName": "london"
+        }
+      },
+      "lat": 51.5074,
+      "lng": -0.1278,
+      "price": 7488,
+      "availableDate": {
+        "departure": "2025-08-09T00:00:00",
+        "arrival": "2025-08-10T10:00:00",
+        "duration": "34 hours"
+      },
+      "hotels": [
+        {
+          "name": "London Hotel 1",
+          "rating": 4.2,
+          "price": 2436,
+          "perNight": true
+        },
+        {
+          "name": "London Hotel 2",
+          "rating": 5.0,
+          "price": 5277,
+          "perNight": true
+        },
+        {
+          "name": "London Hotel 3",
+          "rating": 4.0,
+          "price": 4152,
+          "perNight": true
+        },
+        {
+          "name": "London Hotel 4",
+          "rating": 4.3,
+          "price": 2971,
+          "perNight": true
+        },
+        {
+          "name": "London Hotel 5",
+          "rating": 4.8,
+          "price": 4140,
+          "perNight": true
+        }
+      ],
+      "airplane": {
+        "model": "Boeing 787",
+        "company": "Boeing"
+      }
+    },
+    {
+      "skyId": "SYD",
+      "entityId": "1005",
+      "presentation": {
+        "title": "sydney",
+        "suggestionTitle": "Sydney (Any)",
+        "subtitle": "Australia"
+      },
+      "navigation": {
+        "entityId": "1005",
+        "entityType": "CITY",
+        "localizedName": "sydney",
+        "relevantFlightParams": {
+          "skyId": "SYD",
+          "entityId": "1005",
+          "flightPlaceType": "CITY",
+          "localizedName": "sydney"
+        },
+        "relevantHotelParams": {
+          "entityId": "1005",
+          "entityType": "CITY",
+          "localizedName": "sydney"
+        }
+      },
+      "lat": -33.8688,
+      "lng": 151.2093,
+      "price": 8847,
+      "availableDate": {
+        "departure": "2025-08-10T00:00:00",
+        "arrival": "2025-08-11T04:00:00",
+        "duration": "28 hours"
+      },
+      "hotels": [
+        {
+          "name": "Sydney Hotel 1",
+          "rating": 3.9,
+          "price": 4925,
+          "perNight": true
+        },
+        {
+          "name": "Sydney Hotel 2",
+          "rating": 4.4,
+          "price": 3548,
+          "perNight": true
+        },
+        {
+          "name": "Sydney Hotel 3",
+          "rating": 4.0,
+          "price": 3791,
+          "perNight": true
+        },
+        {
+          "name": "Sydney Hotel 4",
+          "rating": 4.5,
+          "price": 2351,
+          "perNight": true
+        },
+        {
+          "name": "Sydney Hotel 5",
+          "rating": 4.1,
+          "price": 5004,
+          "perNight": true
+        }
+      ],
+      "airplane": {
+        "model": "Boeing 737 MAX",
+        "company": "Boeing"
+      }
+    },
+    {
+      "skyId": "BOM",
+      "entityId": "1006",
+      "presentation": {
+        "title": "mumbai",
+        "suggestionTitle": "Mumbai (Any)",
+        "subtitle": "India"
+      },
+      "navigation": {
+        "entityId": "1006",
+        "entityType": "CITY",
+        "localizedName": "mumbai",
+        "relevantFlightParams": {
+          "skyId": "BOM",
+          "entityId": "1006",
+          "flightPlaceType": "CITY",
+          "localizedName": "mumbai"
+        },
+        "relevantHotelParams": {
+          "entityId": "1006",
+          "entityType": "CITY",
+          "localizedName": "mumbai"
+        }
+      },
+      "lat": 19.076,
+      "lng": 72.8777,
+      "price": 5432,
+      "availableDate": {
+        "departure": "2025-08-11T00:00:00",
+        "arrival": "2025-08-12T08:00:00",
+        "duration": "32 hours"
+      },
+      "hotels": [
+        {
+          "name": "Mumbai Hotel 1",
+          "rating": 4.6,
+          "price": 3256,
+          "perNight": true
+        },
+        {
+          "name": "Mumbai Hotel 2",
+          "rating": 4.5,
+          "price": 5216,
+          "perNight": true
+        },
+        {
+          "name": "Mumbai Hotel 3",
+          "rating": 3.7,
+          "price": 4863,
+          "perNight": true
+        },
+        {
+          "name": "Mumbai Hotel 4",
+          "rating": 4.3,
+          "price": 2566,
+          "perNight": true
+        },
+        {
+          "name": "Mumbai Hotel 5",
+          "rating": 4.1,
+          "price": 4565,
+          "perNight": true
+        }
+      ],
+      "airplane": {
+        "model": "Boeing 737 MAX",
+        "company": "Boeing"
+      }
+    },
+    {
+      "skyId": "CAI",
+      "entityId": "1007",
+      "presentation": {
+        "title": "cairo",
+        "suggestionTitle": "Cairo (Any)",
+        "subtitle": "Egypt"
+      },
+      "navigation": {
+        "entityId": "1007",
+        "entityType": "CITY",
+        "localizedName": "cairo",
+        "relevantFlightParams": {
+          "skyId": "CAI",
+          "entityId": "1007",
+          "flightPlaceType": "CITY",
+          "localizedName": "cairo"
+        },
+        "relevantHotelParams": {
+          "entityId": "1007",
+          "entityType": "CITY",
+          "localizedName": "cairo"
+        }
+      },
+      "lat": 30.0444,
+      "lng": 31.2357,
+      "price": 10815,
+      "availableDate": {
+        "departure": "2025-08-12T00:00:00",
+        "arrival": "2025-08-12T10:00:00",
+        "duration": "10 hours"
+      },
+      "hotels": [
+        {
+          "name": "Cairo Hotel 1",
+          "rating": 4.0,
+          "price": 4800,
+          "perNight": true
+        },
+        {
+          "name": "Cairo Hotel 2",
+          "rating": 4.5,
+          "price": 5210,
+          "perNight": true
+        },
+        {
+          "name": "Cairo Hotel 3",
+          "rating": 3.6,
+          "price": 2534,
+          "perNight": true
+        },
+        {
+          "name": "Cairo Hotel 4",
+          "rating": 5.0,
+          "price": 3957,
+          "perNight": true
+        },
+        {
+          "name": "Cairo Hotel 5",
+          "rating": 3.7,
+          "price": 2228,
+          "perNight": true
+        }
+      ],
+      "airplane": {
+        "model": "Bombardier Q400",
+        "company": "Bombardier"
+      }
+    },
+    {
+      "skyId": "GRU",
+      "entityId": "1008",
+      "presentation": {
+        "title": "s\u00e3opaulo",
+        "suggestionTitle": "S\u00e3o paulo (Any)",
+        "subtitle": "Brazil"
+      },
+      "navigation": {
+        "entityId": "1008",
+        "entityType": "CITY",
+        "localizedName": "s\u00e3o paulo",
+        "relevantFlightParams": {
+          "skyId": "GRU",
+          "entityId": "1008",
+          "flightPlaceType": "CITY",
+          "localizedName": "s\u00e3o paulo"
+        },
+        "relevantHotelParams": {
+          "entityId": "1008",
+          "entityType": "CITY",
+          "localizedName": "s\u00e3o paulo"
+        }
+      },
+      "lat": -23.5505,
+      "lng": -46.6333,
+      "price": 14565,
+      "availableDate": {
+        "departure": "2025-08-13T00:00:00",
+        "arrival": "2025-08-13T23:00:00",
+        "duration": "23 hours"
+      },
+      "hotels": [
+        {
+          "name": "S\u00e3opaulo Hotel 1",
+          "rating": 3.6,
+          "price": 3602,
+          "perNight": true
+        },
+        {
+          "name": "S\u00e3opaulo Hotel 2",
+          "rating": 3.9,
+          "price": 5403,
+          "perNight": true
+        },
+        {
+          "name": "S\u00e3opaulo Hotel 3",
+          "rating": 4.2,
+          "price": 4758,
+          "perNight": true
+        },
+        {
+          "name": "S\u00e3opaulo Hotel 4",
+          "rating": 4.6,
+          "price": 5450,
+          "perNight": true
+        },
+        {
+          "name": "S\u00e3opaulo Hotel 5",
+          "rating": 4.8,
+          "price": 5437,
+          "perNight": true
+        }
+      ],
+      "airplane": {
+        "model": "Boeing 787",
+        "company": "Boeing"
+      }
+    },
+    {
+      "skyId": "YYZ",
+      "entityId": "1009",
+      "presentation": {
+        "title": "toronto",
+        "suggestionTitle": "Toronto (Any)",
+        "subtitle": "Canada"
+      },
+      "navigation": {
+        "entityId": "1009",
+        "entityType": "CITY",
+        "localizedName": "toronto",
+        "relevantFlightParams": {
+          "skyId": "YYZ",
+          "entityId": "1009",
+          "flightPlaceType": "CITY",
+          "localizedName": "toronto"
+        },
+        "relevantHotelParams": {
+          "entityId": "1009",
+          "entityType": "CITY",
+          "localizedName": "toronto"
+        }
+      },
+      "lat": 43.65107,
+      "lng": -79.347015,
+      "price": 8417,
+      "availableDate": {
+        "departure": "2025-08-14T00:00:00",
+        "arrival": "2025-08-15T11:00:00",
+        "duration": "35 hours"
+      },
+      "hotels": [
+        {
+          "name": "Toronto Hotel 1",
+          "rating": 4.2,
+          "price": 2148,
+          "perNight": true
+        },
+        {
+          "name": "Toronto Hotel 2",
+          "rating": 3.7,
+          "price": 2484,
+          "perNight": true
+        },
+        {
+          "name": "Toronto Hotel 3",
+          "rating": 4.4,
+          "price": 4368,
+          "perNight": true
+        },
+        {
+          "name": "Toronto Hotel 4",
+          "rating": 3.5,
+          "price": 2003,
+          "perNight": true
+        },
+        {
+          "name": "Toronto Hotel 5",
+          "rating": 3.7,
+          "price": 2300,
+          "perNight": true
+        }
+      ],
+      "airplane": {
+        "model": "Airbus A320",
+        "company": "Airbus"
+      }
+    },
+    {
+      "skyId": "BER",
+      "entityId": "1010",
+      "presentation": {
+        "title": "berlin",
+        "suggestionTitle": "Berlin (Any)",
+        "subtitle": "Germany"
+      },
+      "navigation": {
+        "entityId": "1010",
+        "entityType": "CITY",
+        "localizedName": "berlin",
+        "relevantFlightParams": {
+          "skyId": "BER",
+          "entityId": "1010",
+          "flightPlaceType": "CITY",
+          "localizedName": "berlin"
+        },
+        "relevantHotelParams": {
+          "entityId": "1010",
+          "entityType": "CITY",
+          "localizedName": "berlin"
+        }
+      },
+      "lat": 52.52,
+      "lng": 13.405,
+      "price": 13778,
+      "availableDate": {
+        "departure": "2025-08-15T00:00:00",
+        "arrival": "2025-08-16T02:00:00",
+        "duration": "26 hours"
+      },
+      "hotels": [
+        {
+          "name": "Berlin Hotel 1",
+          "rating": 4.1,
+          "price": 3657,
+          "perNight": true
+        },
+        {
+          "name": "Berlin Hotel 2",
+          "rating": 4.9,
+          "price": 3248,
+          "perNight": true
+        },
+        {
+          "name": "Berlin Hotel 3",
+          "rating": 3.7,
+          "price": 4977,
+          "perNight": true
+        },
+        {
+          "name": "Berlin Hotel 4",
+          "rating": 4.6,
+          "price": 3205,
+          "perNight": true
+        },
+        {
+          "name": "Berlin Hotel 5",
+          "rating": 4.8,
+          "price": 2376,
+          "perNight": true
+        }
+      ],
+      "airplane": {
+        "model": "Embraer E175",
+        "company": "Embraer"
+      }
+    },
+    {
+      "skyId": "AMS",
+      "entityId": "1011",
+      "presentation": {
+        "title": "amsterdam",
+        "suggestionTitle": "Amsterdam (Any)",
+        "subtitle": "Netherlands"
+      },
+      "navigation": {
+        "entityId": "1011",
+        "entityType": "CITY",
+        "localizedName": "amsterdam",
+        "relevantFlightParams": {
+          "skyId": "AMS",
+          "entityId": "1011",
+          "flightPlaceType": "CITY",
+          "localizedName": "amsterdam"
+        },
+        "relevantHotelParams": {
+          "entityId": "1011",
+          "entityType": "CITY",
+          "localizedName": "amsterdam"
+        }
+      },
+      "lat": 52.3676,
+      "lng": 4.9041,
+      "price": 8714,
+      "availableDate": {
+        "departure": "2025-08-16T00:00:00",
+        "arrival": "2025-08-17T08:00:00",
+        "duration": "32 hours"
+      },
+      "hotels": [
+        {
+          "name": "Amsterdam Hotel 1",
+          "rating": 4.3,
+          "price": 5369,
+          "perNight": true
+        },
+        {
+          "name": "Amsterdam Hotel 2",
+          "rating": 4.8,
+          "price": 2586,
+          "perNight": true
+        },
+        {
+          "name": "Amsterdam Hotel 3",
+          "rating": 4.4,
+          "price": 4173,
+          "perNight": true
+        },
+        {
+          "name": "Amsterdam Hotel 4",
+          "rating": 3.9,
+          "price": 4554,
+          "perNight": true
+        },
+        {
+          "name": "Amsterdam Hotel 5",
+          "rating": 4.1,
+          "price": 3575,
+          "perNight": true
+        }
+      ],
+      "airplane": {
+        "model": "Airbus A350",
+        "company": "Airbus"
+      }
+    },
+    {
+      "skyId": "JNB",
+      "entityId": "1012",
+      "presentation": {
+        "title": "johannesburg",
+        "suggestionTitle": "Johannesburg (Any)",
+        "subtitle": "South Africa"
+      },
+      "navigation": {
+        "entityId": "1012",
+        "entityType": "CITY",
+        "localizedName": "johannesburg",
+        "relevantFlightParams": {
+          "skyId": "JNB",
+          "entityId": "1012",
+          "flightPlaceType": "CITY",
+          "localizedName": "johannesburg"
+        },
+        "relevantHotelParams": {
+          "entityId": "1012",
+          "entityType": "CITY",
+          "localizedName": "johannesburg"
+        }
+      },
+      "lat": -26.2041,
+      "lng": 28.0473,
+      "price": 7384,
+      "availableDate": {
+        "departure": "2025-08-17T00:00:00",
+        "arrival": "2025-08-17T20:00:00",
+        "duration": "20 hours"
+      },
+      "hotels": [
+        {
+          "name": "Johannesburg Hotel 1",
+          "rating": 4.4,
+          "price": 2885,
+          "perNight": true
+        },
+        {
+          "name": "Johannesburg Hotel 2",
+          "rating": 4.7,
+          "price": 3888,
+          "perNight": true
+        },
+        {
+          "name": "Johannesburg Hotel 3",
+          "rating": 4.4,
+          "price": 3281,
+          "perNight": true
+        },
+        {
+          "name": "Johannesburg Hotel 4",
+          "rating": 4.9,
+          "price": 4160,
+          "perNight": true
+        },
+        {
+          "name": "Johannesburg Hotel 5",
+          "rating": 4.2,
+          "price": 2399,
+          "perNight": true
+        }
+      ],
+      "airplane": {
+        "model": "Bombardier Q400",
+        "company": "Bombardier"
+      }
+    },
+    {
+      "skyId": "BCN",
+      "entityId": "1013",
+      "presentation": {
+        "title": "barcelona",
+        "suggestionTitle": "Barcelona (Any)",
+        "subtitle": "Spain"
+      },
+      "navigation": {
+        "entityId": "1013",
+        "entityType": "CITY",
+        "localizedName": "barcelona",
+        "relevantFlightParams": {
+          "skyId": "BCN",
+          "entityId": "1013",
+          "flightPlaceType": "CITY",
+          "localizedName": "barcelona"
+        },
+        "relevantHotelParams": {
+          "entityId": "1013",
+          "entityType": "CITY",
+          "localizedName": "barcelona"
+        }
+      },
+      "lat": 41.3851,
+      "lng": 2.1734,
+      "price": 13238,
+      "availableDate": {
+        "departure": "2025-08-18T00:00:00",
+        "arrival": "2025-08-18T13:00:00",
+        "duration": "13 hours"
+      },
+      "hotels": [
+        {
+          "name": "Barcelona Hotel 1",
+          "rating": 5.0,
+          "price": 3887,
+          "perNight": true
+        },
+        {
+          "name": "Barcelona Hotel 2",
+          "rating": 4.6,
+          "price": 4491,
+          "perNight": true
+        },
+        {
+          "name": "Barcelona Hotel 3",
+          "rating": 3.6,
+          "price": 2860,
+          "perNight": true
+        },
+        {
+          "name": "Barcelona Hotel 4",
+          "rating": 4.1,
+          "price": 3837,
+          "perNight": true
+        },
+        {
+          "name": "Barcelona Hotel 5",
+          "rating": 4.4,
+          "price": 2507,
+          "perNight": true
+        }
+      ],
+      "airplane": {
+        "model": "Airbus A350",
+        "company": "Airbus"
+      }
+    },
+    {
+      "skyId": "ROM",
+      "entityId": "1014",
+      "presentation": {
+        "title": "rome",
+        "suggestionTitle": "Rome (Any)",
+        "subtitle": "Italy"
+      },
+      "navigation": {
+        "entityId": "1014",
+        "entityType": "CITY",
+        "localizedName": "rome",
+        "relevantFlightParams": {
+          "skyId": "ROM",
+          "entityId": "1014",
+          "flightPlaceType": "CITY",
+          "localizedName": "rome"
+        },
+        "relevantHotelParams": {
+          "entityId": "1014",
+          "entityType": "CITY",
+          "localizedName": "rome"
+        }
+      },
+      "lat": 41.9028,
+      "lng": 12.4964,
+      "price": 13253,
+      "availableDate": {
+        "departure": "2025-08-19T00:00:00",
+        "arrival": "2025-08-19T06:00:00",
+        "duration": "6 hours"
+      },
+      "hotels": [
+        {
+          "name": "Rome Hotel 1",
+          "rating": 4.7,
+          "price": 2700,
+          "perNight": true
+        },
+        {
+          "name": "Rome Hotel 2",
+          "rating": 4.3,
+          "price": 2919,
+          "perNight": true
+        },
+        {
+          "name": "Rome Hotel 3",
+          "rating": 4.3,
+          "price": 5280,
+          "perNight": true
+        },
+        {
+          "name": "Rome Hotel 4",
+          "rating": 4.5,
+          "price": 2811,
+          "perNight": true
+        },
+        {
+          "name": "Rome Hotel 5",
+          "rating": 4.8,
+          "price": 2096,
+          "perNight": true
+        }
+      ],
+      "airplane": {
+        "model": "Boeing 737 MAX",
+        "company": "Boeing"
+      }
+    },
+    {
+      "skyId": "BEI",
+      "entityId": "1015",
+      "presentation": {
+        "title": "beijing",
+        "suggestionTitle": "Beijing (Any)",
+        "subtitle": "China"
+      },
+      "navigation": {
+        "entityId": "1015",
+        "entityType": "CITY",
+        "localizedName": "beijing",
+        "relevantFlightParams": {
+          "skyId": "BEI",
+          "entityId": "1015",
+          "flightPlaceType": "CITY",
+          "localizedName": "beijing"
+        },
+        "relevantHotelParams": {
+          "entityId": "1015",
+          "entityType": "CITY",
+          "localizedName": "beijing"
+        }
+      },
+      "lat": 39.9042,
+      "lng": 116.4074,
+      "price": 10991,
+      "availableDate": {
+        "departure": "2025-08-20T00:00:00",
+        "arrival": "2025-08-21T08:00:00",
+        "duration": "32 hours"
+      },
+      "hotels": [
+        {
+          "name": "Beijing Hotel 1",
+          "rating": 4.5,
+          "price": 2780,
+          "perNight": true
+        },
+        {
+          "name": "Beijing Hotel 2",
+          "rating": 4.1,
+          "price": 5468,
+          "perNight": true
+        },
+        {
+          "name": "Beijing Hotel 3",
+          "rating": 4.8,
+          "price": 4467,
+          "perNight": true
+        },
+        {
+          "name": "Beijing Hotel 4",
+          "rating": 3.5,
+          "price": 4994,
+          "perNight": true
+        },
+        {
+          "name": "Beijing Hotel 5",
+          "rating": 4.8,
+          "price": 3767,
+          "perNight": true
+        }
+      ],
+      "airplane": {
+        "model": "Boeing 777",
+        "company": "Boeing"
+      }
+    },
+    {
+      "skyId": "SHA",
+      "entityId": "1016",
+      "presentation": {
+        "title": "shanghai",
+        "suggestionTitle": "Shanghai (Any)",
+        "subtitle": "China"
+      },
+      "navigation": {
+        "entityId": "1016",
+        "entityType": "CITY",
+        "localizedName": "shanghai",
+        "relevantFlightParams": {
+          "skyId": "SHA",
+          "entityId": "1016",
+          "flightPlaceType": "CITY",
+          "localizedName": "shanghai"
+        },
+        "relevantHotelParams": {
+          "entityId": "1016",
+          "entityType": "CITY",
+          "localizedName": "shanghai"
+        }
+      },
+      "lat": 31.2304,
+      "lng": 121.4737,
+      "price": 14519,
+      "availableDate": {
+        "departure": "2025-08-21T00:00:00",
+        "arrival": "2025-08-22T04:00:00",
+        "duration": "28 hours"
+      },
+      "hotels": [
+        {
+          "name": "Shanghai Hotel 1",
+          "rating": 4.8,
+          "price": 4378,
+          "perNight": true
+        },
+        {
+          "name": "Shanghai Hotel 2",
+          "rating": 3.8,
+          "price": 5500,
+          "perNight": true
+        },
+        {
+          "name": "Shanghai Hotel 3",
+          "rating": 4.2,
+          "price": 4766,
+          "perNight": true
+        },
+        {
+          "name": "Shanghai Hotel 4",
+          "rating": 4.7,
+          "price": 3279,
+          "perNight": true
+        },
+        {
+          "name": "Shanghai Hotel 5",
+          "rating": 4.5,
+          "price": 2203,
+          "perNight": true
+        }
+      ],
+      "airplane": {
+        "model": "Boeing 737 MAX",
+        "company": "Boeing"
+      }
+    },
+    {
+      "skyId": "MEX",
+      "entityId": "1017",
+      "presentation": {
+        "title": "mexicocity",
+        "suggestionTitle": "Mexicocity (Any)",
+        "subtitle": "Mexico"
+      },
+      "navigation": {
+        "entityId": "1017",
+        "entityType": "CITY",
+        "localizedName": "mexicocity",
+        "relevantFlightParams": {
+          "skyId": "MEX",
+          "entityId": "1017",
+          "flightPlaceType": "CITY",
+          "localizedName": "mexicocity"
+        },
+        "relevantHotelParams": {
+          "entityId": "1017",
+          "entityType": "CITY",
+          "localizedName": "mexicocity"
+        }
+      },
+      "lat": 19.4326,
+      "lng": -99.1332,
+      "price": 10673,
+      "availableDate": {
+        "departure": "2025-08-22T00:00:00",
+        "arrival": "2025-08-23T06:00:00",
+        "duration": "30 hours"
+      },
+      "hotels": [
+        {
+          "name": "Mexicocity Hotel 1",
+          "rating": 4.5,
+          "price": 4203,
+          "perNight": true
+        },
+        {
+          "name": "Mexicocity Hotel 2",
+          "rating": 3.5,
+          "price": 4967,
+          "perNight": true
+        },
+        {
+          "name": "Mexicocity Hotel 3",
+          "rating": 4.3,
+          "price": 2837,
+          "perNight": true
+        },
+        {
+          "name": "Mexicocity Hotel 4",
+          "rating": 4.7,
+          "price": 4358,
+          "perNight": true
+        },
+        {
+          "name": "Mexicocity Hotel 5",
+          "rating": 4.0,
+          "price": 3535,
+          "perNight": true
+        }
+      ],
+      "airplane": {
+        "model": "Bombardier Q400",
+        "company": "Bombardier"
+      }
+    },
+    {
+      "skyId": "BUE",
+      "entityId": "1018",
+      "presentation": {
+        "title": "buenosaires",
+        "suggestionTitle": "Buenosaires (Any)",
+        "subtitle": "Argentina"
+      },
+      "navigation": {
+        "entityId": "1018",
+        "entityType": "CITY",
+        "localizedName": "buenosaires",
+        "relevantFlightParams": {
+          "skyId": "BUE",
+          "entityId": "1018",
+          "flightPlaceType": "CITY",
+          "localizedName": "buenosaires"
+        },
+        "relevantHotelParams": {
+          "entityId": "1018",
+          "entityType": "CITY",
+          "localizedName": "buenosaires"
+        }
+      },
+      "lat": -34.6037,
+      "lng": -58.3816,
+      "price": 5259,
+      "availableDate": {
+        "departure": "2025-08-23T00:00:00",
+        "arrival": "2025-08-24T06:00:00",
+        "duration": "30 hours"
+      },
+      "hotels": [
+        {
+          "name": "Buenosaires Hotel 1",
+          "rating": 4.4,
+          "price": 2951,
+          "perNight": true
+        },
+        {
+          "name": "Buenosaires Hotel 2",
+          "rating": 3.6,
+          "price": 2510,
+          "perNight": true
+        },
+        {
+          "name": "Buenosaires Hotel 3",
+          "rating": 4.7,
+          "price": 3028,
+          "perNight": true
+        },
+        {
+          "name": "Buenosaires Hotel 4",
+          "rating": 4.3,
+          "price": 3765,
+          "perNight": true
+        },
+        {
+          "name": "Buenosaires Hotel 5",
+          "rating": 3.9,
+          "price": 4237,
+          "perNight": true
+        }
+      ],
+      "airplane": {
+        "model": "Airbus A350",
+        "company": "Airbus"
+      }
+    },
+    {
+      "skyId": "IST",
+      "entityId": "1019",
+      "presentation": {
+        "title": "istanbul",
+        "suggestionTitle": "Istanbul (Any)",
+        "subtitle": "Turkey"
+      },
+      "navigation": {
+        "entityId": "1019",
+        "entityType": "CITY",
+        "localizedName": "istanbul",
+        "relevantFlightParams": {
+          "skyId": "IST",
+          "entityId": "1019",
+          "flightPlaceType": "CITY",
+          "localizedName": "istanbul"
+        },
+        "relevantHotelParams": {
+          "entityId": "1019",
+          "entityType": "CITY",
+          "localizedName": "istanbul"
+        }
+      },
+      "lat": 41.0082,
+      "lng": 28.9784,
+      "price": 11275,
+      "availableDate": {
+        "departure": "2025-08-24T00:00:00",
+        "arrival": "2025-08-25T08:00:00",
+        "duration": "32 hours"
+      },
+      "hotels": [
+        {
+          "name": "Istanbul Hotel 1",
+          "rating": 4.4,
+          "price": 4654,
+          "perNight": true
+        },
+        {
+          "name": "Istanbul Hotel 2",
+          "rating": 3.9,
+          "price": 2377,
+          "perNight": true
+        },
+        {
+          "name": "Istanbul Hotel 3",
+          "rating": 3.8,
+          "price": 4581,
+          "perNight": true
+        },
+        {
+          "name": "Istanbul Hotel 4",
+          "rating": 3.9,
+          "price": 2353,
+          "perNight": true
+        },
+        {
+          "name": "Istanbul Hotel 5",
+          "rating": 4.3,
+          "price": 5134,
+          "perNight": true
+        }
+      ],
+      "airplane": {
+        "model": "Bombardier CRJ900",
+        "company": "Bombardier"
+      }
+    },
+    {
+      "skyId": "DEL",
+      "entityId": "1020",
+      "presentation": {
+        "title": "delhi",
+        "suggestionTitle": "Delhi (Any)",
+        "subtitle": "India"
+      },
+      "navigation": {
+        "entityId": "1020",
+        "entityType": "CITY",
+        "localizedName": "delhi",
+        "relevantFlightParams": {
+          "skyId": "DEL",
+          "entityId": "1020",
+          "flightPlaceType": "CITY",
+          "localizedName": "delhi"
+        },
+        "relevantHotelParams": {
+          "entityId": "1020",
+          "entityType": "CITY",
+          "localizedName": "delhi"
+        }
+      },
+      "lat": 28.6139,
+      "lng": 77.209,
+      "price": 7290,
+      "availableDate": {
+        "departure": "2025-08-25T00:00:00",
+        "arrival": "2025-08-25T18:00:00",
+        "duration": "18 hours"
+      },
+      "hotels": [
+        {
+          "name": "Delhi Hotel 1",
+          "rating": 4.9,
+          "price": 2646,
+          "perNight": true
+        },
+        {
+          "name": "Delhi Hotel 2",
+          "rating": 3.9,
+          "price": 3118,
+          "perNight": true
+        },
+        {
+          "name": "Delhi Hotel 3",
+          "rating": 4.7,
+          "price": 5179,
+          "perNight": true
+        },
+        {
+          "name": "Delhi Hotel 4",
+          "rating": 4.6,
+          "price": 4827,
+          "perNight": true
+        },
+        {
+          "name": "Delhi Hotel 5",
+          "rating": 4.6,
+          "price": 4827,
+          "perNight": true
+        }
+      ],
+      "airplane": {
+        "model": "Airbus A330",
+        "company": "Airbus"
+      }
+    },
+    {
+      "skyId": "SEO",
+      "entityId": "1021",
+      "presentation": {
+        "title": "seoul",
+        "suggestionTitle": "Seoul (Any)",
+        "subtitle": "South Korea"
+      },
+      "navigation": {
+        "entityId": "1021",
+        "entityType": "CITY",
+        "localizedName": "seoul",
+        "relevantFlightParams": {
+          "skyId": "SEO",
+          "entityId": "1021",
+          "flightPlaceType": "CITY",
+          "localizedName": "seoul"
+        },
+        "relevantHotelParams": {
+          "entityId": "1021",
+          "entityType": "CITY",
+          "localizedName": "seoul"
+        }
+      },
+      "lat": 37.5665,
+      "lng": 126.978,
+      "price": 5564,
+      "availableDate": {
+        "departure": "2025-08-26T00:00:00",
+        "arrival": "2025-08-27T02:00:00",
+        "duration": "26 hours"
+      },
+      "hotels": [
+        {
+          "name": "Seoul Hotel 1",
+          "rating": 3.5,
+          "price": 2535,
+          "perNight": true
+        },
+        {
+          "name": "Seoul Hotel 2",
+          "rating": 4.9,
+          "price": 4380,
+          "perNight": true
+        },
+        {
+          "name": "Seoul Hotel 3",
+          "rating": 3.8,
+          "price": 3758,
+          "perNight": true
+        },
+        {
+          "name": "Seoul Hotel 4",
+          "rating": 4.3,
+          "price": 2841,
+          "perNight": true
+        },
+        {
+          "name": "Seoul Hotel 5",
+          "rating": 4.3,
+          "price": 5124,
+          "perNight": true
+        }
+      ],
+      "airplane": {
+        "model": "Embraer E175",
+        "company": "Embraer"
+      }
+    },
+    {
+      "skyId": "BKK",
+      "entityId": "1022",
+      "presentation": {
+        "title": "bangkok",
+        "suggestionTitle": "Bangkok (Any)",
+        "subtitle": "Thailand"
+      },
+      "navigation": {
+        "entityId": "1022",
+        "entityType": "CITY",
+        "localizedName": "bangkok",
+        "relevantFlightParams": {
+          "skyId": "BKK",
+          "entityId": "1022",
+          "flightPlaceType": "CITY",
+          "localizedName": "bangkok"
+        },
+        "relevantHotelParams": {
+          "entityId": "1022",
+          "entityType": "CITY",
+          "localizedName": "bangkok"
+        }
+      },
+      "lat": 13.7563,
+      "lng": 100.5018,
+      "price": 10884,
+      "availableDate": {
+        "departure": "2025-08-27T00:00:00",
+        "arrival": "2025-08-27T07:00:00",
+        "duration": "7 hours"
+      },
+      "hotels": [
+        {
+          "name": "Bangkok Hotel 1",
+          "rating": 5.0,
+          "price": 2056,
+          "perNight": true
+        },
+        {
+          "name": "Bangkok Hotel 2",
+          "rating": 4.2,
+          "price": 2031,
+          "perNight": true
+        },
+        {
+          "name": "Bangkok Hotel 3",
+          "rating": 4.1,
+          "price": 3345,
+          "perNight": true
+        },
+        {
+          "name": "Bangkok Hotel 4",
+          "rating": 4.1,
+          "price": 3139,
+          "perNight": true
+        },
+        {
+          "name": "Bangkok Hotel 5",
+          "rating": 3.7,
+          "price": 5484,
+          "perNight": true
+        }
+      ],
+      "airplane": {
+        "model": "Airbus A330",
+        "company": "Airbus"
+      }
+    },
+    {
+      "skyId": "HKG",
+      "entityId": "1023",
+      "presentation": {
+        "title": "hongkong",
+        "suggestionTitle": "Hongkong (Any)",
+        "subtitle": "Hong Kong"
+      },
+      "navigation": {
+        "entityId": "1023",
+        "entityType": "CITY",
+        "localizedName": "hongkong",
+        "relevantFlightParams": {
+          "skyId": "HKG",
+          "entityId": "1023",
+          "flightPlaceType": "CITY",
+          "localizedName": "hongkong"
+        },
+        "relevantHotelParams": {
+          "entityId": "1023",
+          "entityType": "CITY",
+          "localizedName": "hongkong"
+        }
+      },
+      "lat": 22.3193,
+      "lng": 114.1694,
+      "price": 11570,
+      "availableDate": {
+        "departure": "2025-08-28T00:00:00",
+        "arrival": "2025-08-29T03:00:00",
+        "duration": "27 hours"
+      },
+      "hotels": [
+        {
+          "name": "Hongkong Hotel 1",
+          "rating": 4.6,
+          "price": 2091,
+          "perNight": true
+        },
+        {
+          "name": "Hongkong Hotel 2",
+          "rating": 4.0,
+          "price": 3488,
+          "perNight": true
+        },
+        {
+          "name": "Hongkong Hotel 3",
+          "rating": 3.7,
+          "price": 4703,
+          "perNight": true
+        },
+        {
+          "name": "Hongkong Hotel 4",
+          "rating": 3.9,
+          "price": 3552,
+          "perNight": true
+        },
+        {
+          "name": "Hongkong Hotel 5",
+          "rating": 4.5,
+          "price": 3353,
+          "perNight": true
+        }
+      ],
+      "airplane": {
+        "model": "Embraer E190",
+        "company": "Embraer"
+      }
+    },
+    {
+      "skyId": "KUL",
+      "entityId": "1024",
+      "presentation": {
+        "title": "kualalumpur",
+        "suggestionTitle": "Kualalumpur (Any)",
+        "subtitle": "Malaysia"
+      },
+      "navigation": {
+        "entityId": "1024",
+        "entityType": "CITY",
+        "localizedName": "kualalumpur",
+        "relevantFlightParams": {
+          "skyId": "KUL",
+          "entityId": "1024",
+          "flightPlaceType": "CITY",
+          "localizedName": "kualalumpur"
+        },
+        "relevantHotelParams": {
+          "entityId": "1024",
+          "entityType": "CITY",
+          "localizedName": "kualalumpur"
+        }
+      },
+      "lat": 3.139,
+      "lng": 101.6869,
+      "price": 10188,
+      "availableDate": {
+        "departure": "2025-08-29T00:00:00",
+        "arrival": "2025-08-30T06:00:00",
+        "duration": "30 hours"
+      },
+      "hotels": [
+        {
+          "name": "Kualalumpur Hotel 1",
+          "rating": 4.2,
+          "price": 4268,
+          "perNight": true
+        },
+        {
+          "name": "Kualalumpur Hotel 2",
+          "rating": 4.0,
+          "price": 4661,
+          "perNight": true
+        },
+        {
+          "name": "Kualalumpur Hotel 3",
+          "rating": 4.3,
+          "price": 2510,
+          "perNight": true
+        },
+        {
+          "name": "Kualalumpur Hotel 4",
+          "rating": 3.8,
+          "price": 4138,
+          "perNight": true
+        },
+        {
+          "name": "Kualalumpur Hotel 5",
+          "rating": 4.8,
+          "price": 4853,
+          "perNight": true
+        }
+      ],
+      "airplane": {
+        "model": "Airbus A350",
+        "company": "Airbus"
+      }
+    },
+    {
+      "skyId": "JAK",
+      "entityId": "1025",
+      "presentation": {
+        "title": "jakarta",
+        "suggestionTitle": "Jakarta (Any)",
+        "subtitle": "Indonesia"
+      },
+      "navigation": {
+        "entityId": "1025",
+        "entityType": "CITY",
+        "localizedName": "jakarta",
+        "relevantFlightParams": {
+          "skyId": "JAK",
+          "entityId": "1025",
+          "flightPlaceType": "CITY",
+          "localizedName": "jakarta"
+        },
+        "relevantHotelParams": {
+          "entityId": "1025",
+          "entityType": "CITY",
+          "localizedName": "jakarta"
+        }
+      },
+      "lat": -6.2088,
+      "lng": 106.8456,
+      "price": 8714,
+      "availableDate": {
+        "departure": "2025-08-30T00:00:00",
+        "arrival": "2025-08-31T12:00:00",
+        "duration": "36 hours"
+      },
+      "hotels": [
+        {
+          "name": "Jakarta Hotel 1",
+          "rating": 4.7,
+          "price": 3411,
+          "perNight": true
+        },
+        {
+          "name": "Jakarta Hotel 2",
+          "rating": 4.4,
+          "price": 3120,
+          "perNight": true
+        },
+        {
+          "name": "Jakarta Hotel 3",
+          "rating": 3.6,
+          "price": 2184,
+          "perNight": true
+        },
+        {
+          "name": "Jakarta Hotel 4",
+          "rating": 3.9,
+          "price": 4813,
+          "perNight": true
+        },
+        {
+          "name": "Jakarta Hotel 5",
+          "rating": 3.6,
+          "price": 2044,
+          "perNight": true
+        }
+      ],
+      "airplane": {
+        "model": "Bombardier CRJ900",
+        "company": "Bombardier"
+      }
+    },
+    {
+      "skyId": "LIM",
+      "entityId": "1026",
+      "presentation": {
+        "title": "lima",
+        "suggestionTitle": "Lima (Any)",
+        "subtitle": "Peru"
+      },
+      "navigation": {
+        "entityId": "1026",
+        "entityType": "CITY",
+        "localizedName": "lima",
+        "relevantFlightParams": {
+          "skyId": "LIM",
+          "entityId": "1026",
+          "flightPlaceType": "CITY",
+          "localizedName": "lima"
+        },
+        "relevantHotelParams": {
+          "entityId": "1026",
+          "entityType": "CITY",
+          "localizedName": "lima"
+        }
+      },
+      "lat": -12.0464,
+      "lng": -77.0428,
+      "price": 6956,
+      "availableDate": {
+        "departure": "2025-08-31T00:00:00",
+        "arrival": "2025-09-01T05:00:00",
+        "duration": "29 hours"
+      },
+      "hotels": [
+        {
+          "name": "Lima Hotel 1",
+          "rating": 4.0,
+          "price": 3172,
+          "perNight": true
+        },
+        {
+          "name": "Lima Hotel 2",
+          "rating": 3.6,
+          "price": 4113,
+          "perNight": true
+        },
+        {
+          "name": "Lima Hotel 3",
+          "rating": 4.0,
+          "price": 2830,
+          "perNight": true
+        },
+        {
+          "name": "Lima Hotel 4",
+          "rating": 4.4,
+          "price": 2494,
+          "perNight": true
+        },
+        {
+          "name": "Lima Hotel 5",
+          "rating": 4.7,
+          "price": 3495,
+          "perNight": true
+        }
+      ],
+      "airplane": {
+        "model": "Boeing 787",
+        "company": "Boeing"
+      }
+    },
+    {
+      "skyId": "BOG",
+      "entityId": "1027",
+      "presentation": {
+        "title": "bogota",
+        "suggestionTitle": "Bogota (Any)",
+        "subtitle": "Colombia"
+      },
+      "navigation": {
+        "entityId": "1027",
+        "entityType": "CITY",
+        "localizedName": "bogota",
+        "relevantFlightParams": {
+          "skyId": "BOG",
+          "entityId": "1027",
+          "flightPlaceType": "CITY",
+          "localizedName": "bogota"
+        },
+        "relevantHotelParams": {
+          "entityId": "1027",
+          "entityType": "CITY",
+          "localizedName": "bogota"
+        }
+      },
+      "lat": 4.711,
+      "lng": -74.0721,
+      "price": 10308,
+      "availableDate": {
+        "departure": "2025-09-01T00:00:00",
+        "arrival": "2025-09-02T04:00:00",
+        "duration": "28 hours"
+      },
+      "hotels": [
+        {
+          "name": "Bogota Hotel 1",
+          "rating": 4.3,
+          "price": 3546,
+          "perNight": true
+        },
+        {
+          "name": "Bogota Hotel 2",
+          "rating": 4.0,
+          "price": 2218,
+          "perNight": true
+        },
+        {
+          "name": "Bogota Hotel 3",
+          "rating": 4.3,
+          "price": 5255,
+          "perNight": true
+        },
+        {
+          "name": "Bogota Hotel 4",
+          "rating": 3.9,
+          "price": 5066,
+          "perNight": true
+        },
+        {
+          "name": "Bogota Hotel 5",
+          "rating": 3.8,
+          "price": 2221,
+          "perNight": true
+        }
+      ],
+      "airplane": {
+        "model": "Boeing 737 MAX",
+        "company": "Boeing"
+      }
+    }
+  ]
+}
